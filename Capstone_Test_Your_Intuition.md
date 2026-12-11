@@ -28,14 +28,12 @@
 
 :::{admonition} 🎯 Learning Objectives :class: tip
 
-## 
-
 By the end of this capstone project, you will be able to:
 
 * **Model dividend timing and carry:** Quantify how cash dividends shift call and put values and reshape the financing/carry story of put-call parity around the `5%` baseline.  
 * **Evaluate early-exercise trade-offs:** Weigh immediate early exercise against holding or waiting for both ITM calls (considering dividends, remaining time value, and foregone interest on strike \$K\$) and deep ITM puts across shorter and longer maturities.  
-* **Reason through spread Greeks:** Predict how **Delta** and **Gamma** behave across spot prices, strike widths, and volatility regimes (`20%`, `30%`, `40%`) for \*\*bull\*\* and **bear** spreads, and check your intuition numerically.  
-* **Connect contract-to-linear hedging to IRR and arbitrage bands:** Extract implied repo rates over term (\$t\$ to \$T\$) and short intervals (\$\\Delta t \\to 0\$) from a delta hedge, see why IRR alone is only part of the option-pricing story before the Black-Scholes chapter, and assess real-world arbitrage bands.
+* **Reason through spread Greeks:** Predict how **Delta** and **Gamma** behave across spot prices, strike widths, and volatility regimes (`20%`, `30%`, `40%`) for **bull** and **bear** spreads, and check your intuition numerically.  
+* **Connect contract-to-linear hedging to IRR and arbitrage bands:** Extract implied repo rates over term ($t$ to $T$) and short intervals ($\Delta t \to 0$) from a delta hedge, see why IRR alone is only part of the option-pricing story before the Black-Scholes chapter, and assess real-world arbitrage bands.
 
 
   
