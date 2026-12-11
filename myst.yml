@@ -1,0 +1,71 @@
+version: 1
+project:
+  title: >-
+    "🎲📈 Conceptualizing And Visualizing Options"
+  abstract: |
+    Introduction To Options
+  github: PatrickJHess/Derivatives-Options-Chapter-One
+  copyright: >-
+    2025 by the University of Virginia Darden School Foundation,
+    Charlottesville, VA.
+  authors:
+    - name: ""
+
+
+#  exports:
+#    - format: pdf
+#      template: lapreprint-typst
+#      output: book.pdf      # The filename it creates
+#      id: my_pdf_export     # The "name" of this specific job
+
+  downloads:
+    - id: my_pdf_export     # ONLY USE THE ID HERE
+      title: Download PDF
+  toc:
+    - title: Introduction
+      file: intro.md
+    - title: '💡🖼️ Chapter One: Conceptualizing And Visualizing Option Pricing'
+      children:
+        - title: '📈 Payoff, Price, and Option Sensitivities'
+          file: notebooks/Option_Pricing_Intution_With_Simple_Simulations.ipynb
+        - title: '🧩 Traditional Option Strategies: Combining Legs on Simulated Paths'
+          file: notebooks/Option_Strategiesipynb.ipynb
+        - title: '🎓 Capstone Project: Test Your Intuition With A Few Real-World Twists'
+          file: Capstone_Test_Your_Intuition.md
+
+        - title: 📝 Chapter Summary
+          file: Chapter_Summary.md
+
+    - title: Other Chapters Of The Volume
+      children:
+        - title: 'Chapter Two: 📈 Visualizing the Concepts and Applying the Model: Arbitrage and the Cost of Carry'
+          url: https://patrickjhess.github.io/Derivatives-Futures-Chapter-Two/
+        - title: 'Chapters Three: 📊 Synthetic Portfolios and Benchmark Risk Spanning'
+          url: https://patrickjhess.github.io/Derivatives-Futures-Chapter-Three/
+        - title: 'Chapters Four: 📊 Fixed Income Futures'
+          url: https://patrickjhess.github.io/Derivatives-Futures-Chapter-Four/
+  jupyter:
+    binder:
+      repo: PatrickJHess/Derivatives-Options-Chapter-One
+      ref: master
+ 
+site:
+  template: book-theme
+  options:
+    repository: https://github.com/PatrickJHess/Derivatives-Options-Chapter-One
+    style: shared_files_finpy/static/custom.css
+    base_url: /Derivatives-Options-Chapter-One/
+    thebe: true  # This enables the engine
+    # The 'binder' block MUST be indented under 'options'
+    binder:
+      repo: PatrickJHess/Derivatives-Options-Chapter-One
+      ref: master
+      binderUrl: https://mybinder.org
+
+
+
+
+
+
+      
+

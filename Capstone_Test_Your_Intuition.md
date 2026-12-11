@@ -1,4 +1,4 @@
-# ***🎓 Capstone Project: Test Your Intuition With A Few Real-World Twists***
+# 🎓 Capstone: Test Your Intuition With A Few Real-World Twists
 
 ---
 
@@ -57,5 +57,9 @@ By the end of this capstone project, you will be able to:
    - **6.2:** Refer to Delta.  
    - **6.3:** Can a riskless hedge be used to infer a price?  
      
-
 :::{dropdown} 🔑 Here Is A Solution (Click to Expand)
+
+```{include} Chapter_One.md
+
+:::
+
