@@ -1,6 +1,7 @@
 numpy
 pandas
 openpyxl
+altair
 pathvalidate
 matplotlib
 python-dateutil
