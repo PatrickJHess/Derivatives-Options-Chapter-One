@@ -25,9 +25,8 @@
    - **6.3:** Could the IRR "secret sauce" be applied to estimate the price of *any* option—or does pricing a derivative ultimately depend on specifying the **stochastic law of motion of St** (as in Black-Scholes, where St's dynamics determine the derivative's law of motion and replication), alongside real-world **arbitrage bands**?
 
 ---
-
 :::{admonition} 🎯 Learning Objectives
- :class: tip
+:class: tip
 
 By the end of this capstone project, you will be able to:
 
@@ -37,7 +36,6 @@ By the end of this capstone project, you will be able to:
 * **Connect contract-to-linear hedging to IRR and arbitrage bands:** Extract implied repo rates over term ($t$ to $T$) and short intervals ($\Delta t \to 0$) from a delta hedge, see why IRR alone is only part of the option-pricing story before the Black-Scholes chapter, and assess real-world arbitrage bands.
 
 :::
-  
 ---
 
 ---
